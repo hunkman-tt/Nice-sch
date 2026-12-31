@@ -1,0 +1,51 @@
+# Local outputs may contain PDK or customer data
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+demo-out*/
+*.il
+*.ils
+*.json
+*.jsonl
+!/scripts/sch_kit/corpus_index.json
+!/scripts/sch_kit/learned_priors.json
+*.scs
+*.sp
+*.spice
+*.cdl
+*.net
+*.raw
+*.psf
+*.pdk
+*.zip
+CDS.log*
+cds.lib
+.env
+
+# Local training inputs and backup copies
+/data/analog_canvas_*/
+/references/local/
+*.json.bak
+*.bak
+*.tmp
+*.log
+*~
+
+# Local verification and design data
+/sample/
+*.oa
+*.cdslck
+.cdsinit
+.cdsenv
+.env.*
+!.env.example
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

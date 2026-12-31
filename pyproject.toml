@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nice-sch-kit"
+version = "1.1.1+public"
+description = "Multi-PDK Analog/Mixed-Signal Schematic & Industry-Standard Symbol Engine for Cadence Virtuoso (Pure Python stdlib)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "scripts"}
+
+[tool.setuptools.packages.find]
+where = ["scripts"]
+include = ["sch_kit*"]
+
+[tool.setuptools.package-data]
+sch_kit = ["corpus_index.json", "learned_priors.json"]
